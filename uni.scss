@@ -1,0 +1,14 @@
+/**
+ * uni.scss —— 全局 SCSS 变量（供 uni-app 编译期使用）
+ *
+ * 本项目界面样式主要使用 App.vue 中定义的 CSS 变量（设计令牌），
+ * 此文件保留以兼容 HBuilderX 工程模板，可在此补充 SCSS 变量。
+ */
+
+$uni-color-primary: #5ba3e6;
+$uni-color-success: #2ea44f;
+$uni-color-warning: #e8a13c;
+$uni-color-error: #e5484d;
+$uni-text-color: #2b3440;
+$uni-text-color-grey: #6b7484;
+$uni-bg-color: #ffffff;

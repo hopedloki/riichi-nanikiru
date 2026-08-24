@@ -1,0 +1,59 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "最优切牌建议"
+      }
+    },
+    {
+      "path": "pages/shanten/shanten",
+      "style": {
+        "navigationBarTitleText": "向听数计算"
+      }
+    },
+    {
+      "path": "pages/yaku/yaku",
+      "style": {
+        "navigationBarTitleText": "胡牌分析"
+      }
+    },
+    {
+      "path": "pages/practice/practice",
+      "style": {
+        "navigationBarTitleText": "切牌练习"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "日麻工具",
+    "navigationBarBackgroundColor": "#5ba3e6",
+    "backgroundColor": "#f0f7ff"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#8a92a6",
+    "selectedColor": "#5ba3e6",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "切牌建议"
+      },
+      {
+        "pagePath": "pages/shanten/shanten",
+        "text": "向听数"
+      },
+      {
+        "pagePath": "pages/yaku/yaku",
+        "text": "胡牌分析"
+      },
+      {
+        "pagePath": "pages/practice/practice",
+        "text": "切牌练习"
+      }
+    ]
+  }
+}

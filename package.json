@@ -1,0 +1,10 @@
+{
+  "name": "richi-mahjong-tool",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "日本麻将工具应用（UNIAPP）：最优切牌建议 / 向听数 / 和牌与役种判断",
+  "scripts": {
+    "test": "node test/run-tests.mjs"
+  },
+  "license": "MIT"
+}

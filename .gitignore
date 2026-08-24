@@ -1,0 +1,17 @@
+# 依赖
+node_modules/
+
+# 编译产物（HBuilderX / uni-app）
+unpackage/
+dist/
+
+# 本地 IDE 配置
+.claude/
+.idea/
+.vscode/
+*.local
+
+# 日志与临时文件
+*.log
+.DS_Store
+Thumbs.db
