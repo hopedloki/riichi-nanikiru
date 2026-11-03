@@ -23,8 +23,6 @@ H5、微信小程序、iOS / Android App 等平台。
   （CC0 公有领域），位于 `static/tiles/`，可无损缩放、清晰美观。
 - **浅色主题 + 渐变**：浅蓝主题通过 CSS 变量（App.vue）与 `utils/theme.js` 统一管理，
   避免 emoji 图标，全部使用文字与图形；响应式布局适配移动端与桌面端。
-- **建议文案去 AI 味**：切牌练习的建议文案遵循 [stop-slop](https://github.com/hardikpandya/stop-slop)
-  写作规范（无 meta 提示语、无破折号、无金句、无 emoji），句式按手牌哈希确定性轮换。
 - **大量中文注释**：算法与界面代码均附带详细注释，便于阅读与二次开发。
 
 ## 目录结构
